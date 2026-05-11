@@ -1,0 +1,5 @@
+akshare
+pandas
+sqlalchemy
+matplotlib
+plotly
